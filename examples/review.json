@@ -1,0 +1,139 @@
+{
+  "Records": [
+    {
+      "eventVersion": "1.09",
+      "eventTime": "2025-04-15T09:15:00Z",
+      "eventSource": "iam.amazonaws.com",
+      "eventName": "AttachRolePolicy",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.44",
+      "eventID": "ac4b1e21-43a7-4d90-99d8-000000000104",
+      "eventCategory": "Management",
+      "managementEvent": true,
+      "recipientAccountId": "000000000001",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "AIDAEXAMPLEOPERATOR01",
+        "arn": "arn:aws:iam::000000000001:user/sample-operator",
+        "accountId": "000000000001",
+        "userName": "sample-operator"
+      },
+      "eventType": "AwsApiCall",
+      "readOnly": false,
+      "requestParameters": {
+        "roleName": "InventoryReader",
+        "policyArn": "arn:aws:iam::aws:policy/ReadOnlyAccess"
+      },
+      "responseElements": null
+    },
+    {
+      "eventVersion": "1.09",
+      "eventTime": "2025-04-15T08:45:00Z",
+      "eventSource": "signin.amazonaws.com",
+      "eventName": "ConsoleLogin",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.44",
+      "eventID": "ac4b1e21-43a7-4d90-99d8-000000000101",
+      "eventCategory": "Management",
+      "managementEvent": true,
+      "recipientAccountId": "000000000001",
+      "userIdentity": {
+        "type": "Root",
+        "principalId": "000000000001",
+        "arn": "arn:aws:iam::000000000001:root",
+        "accountId": "000000000001"
+      },
+      "eventType": "AwsConsoleSignIn",
+      "readOnly": false,
+      "requestParameters": null,
+      "responseElements": {
+        "ConsoleLogin": "Success"
+      },
+      "additionalEventData": {
+        "MFAUsed": "No"
+      }
+    },
+    {
+      "eventVersion": "1.09",
+      "eventTime": "2025-04-15T09:16:00Z",
+      "eventSource": "iam.amazonaws.com",
+      "eventName": "AttachRolePolicy",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.44",
+      "eventID": "ac4b1e21-43a7-4d90-99d8-000000000105",
+      "eventCategory": "Management",
+      "managementEvent": true,
+      "recipientAccountId": "000000000001",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "AIDAEXAMPLEOPERATOR01",
+        "arn": "arn:aws:iam::000000000001:user/sample-operator",
+        "accountId": "000000000001",
+        "userName": "sample-operator"
+      },
+      "eventType": "AwsApiCall",
+      "readOnly": false,
+      "requestParameters": {
+        "roleName": "InventoryReader",
+        "policyArn": "arn:aws:iam::aws:policy/ReadOnlyAccess"
+      },
+      "responseElements": null
+    },
+    {
+      "eventVersion": "1.09",
+      "eventTime": "2025-04-15T09:09:00Z",
+      "eventSource": "iam.amazonaws.com",
+      "eventName": "AttachRolePolicy",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.44",
+      "eventID": "ac4b1e21-43a7-4d90-99d8-000000000103",
+      "eventCategory": "Management",
+      "managementEvent": true,
+      "recipientAccountId": "000000000001",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "AIDAEXAMPLEOPERATOR01",
+        "arn": "arn:aws:iam::000000000001:user/sample-operator",
+        "accountId": "000000000001",
+        "userName": "sample-operator"
+      },
+      "eventType": "AwsApiCall",
+      "readOnly": false,
+      "requestParameters": {
+        "roleName": "InventoryReader",
+        "policyArn": "arn:aws:iam::aws:policy/ReadOnlyAccess"
+      },
+      "responseElements": null,
+      "errorCode": "AccessDenied",
+      "errorMessage": "Access denied"
+    },
+    {
+      "eventVersion": "1.09",
+      "eventTime": "2025-04-15T09:00:00Z",
+      "eventSource": "iam.amazonaws.com",
+      "eventName": "AttachRolePolicy",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.44",
+      "eventID": "ac4b1e21-43a7-4d90-99d8-000000000102",
+      "eventCategory": "Management",
+      "managementEvent": true,
+      "recipientAccountId": "000000000001",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "AIDAEXAMPLEOPERATOR01",
+        "arn": "arn:aws:iam::000000000001:user/sample-operator",
+        "accountId": "000000000001",
+        "userName": "sample-operator"
+      },
+      "eventType": "AwsApiCall",
+      "readOnly": false,
+      "requestParameters": {
+        "roleName": "InventoryReader",
+        "policyArn": "arn:aws:iam::aws:policy/ReadOnlyAccess"
+      },
+      "responseElements": null,
+      "errorCode": "AccessDenied",
+      "errorMessage": "Access denied"
+    }
+  ]
+}

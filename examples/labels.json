@@ -1,0 +1,33 @@
+{
+  "cases": [
+    {
+      "file": "review.json",
+      "expected": [
+        {
+          "rule": "ROOT_CONSOLE_NO_MFA",
+          "account": "000000000001",
+          "event_ids": [
+            "ac4b1e21-43a7-4d90-99d8-000000000101"
+          ]
+        },
+        {
+          "rule": "IAM_POLICY_RETRY",
+          "account": "000000000001",
+          "event_ids": [
+            "ac4b1e21-43a7-4d90-99d8-000000000102",
+            "ac4b1e21-43a7-4d90-99d8-000000000103",
+            "ac4b1e21-43a7-4d90-99d8-000000000104"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "clean.json",
+      "expected": []
+    },
+    {
+      "file": "empty.json",
+      "expected": []
+    }
+  ]
+}
